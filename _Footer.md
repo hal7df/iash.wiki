@@ -1,1 +1,1 @@
-Go [home](Home)
+iash wiki -- Go [home](Home)
