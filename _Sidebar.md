@@ -1,9 +1,9 @@
-* Current version (v0.2 "Firmament")
+* **Current version**
   * API reference
   * Runtime documentation
     * [Standard environment variables](Standard-Environment-Variables)
     * [Debug console commands](Debug-Console-Commands)
-* Older versions
+* **Older versions**
   * API reference
   * Runtime documentation
     * [Standard environment variables](Standard-Environment-Variables-(old-versions))
