@@ -16,5 +16,5 @@
     * **WARNING**: Because iash uses this path to load the previous environment, only the configuration written to the default path will be read.
     * Defaults:
       * Unix-based platforms: `$HOME/.config/$IASH_APP_NAME`
-      * Windows Vista+: `%LOCALAPPDATA%/$IASH_APP_NAME`
-      * Windows 2000/XP: `%APPDATA%/$IASH_APP_NAME`
+      * Windows Vista+: `%LOCALAPPDATA%\$IASH_APP_NAME`
+      * Windows 2000/XP: `%APPDATA%\$IASH_APP_NAME`
