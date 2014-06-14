@@ -7,3 +7,4 @@
   * API reference
   * Runtime documentation
     * [Standard environment variables](Standard-Environment-Variables-(old-versions))
+    * [Debug console commands](Debug-Console-Commands-(old-versions))
