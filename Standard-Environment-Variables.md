@@ -2,8 +2,9 @@ _For environment variables from previous versions, see [Standard Environment Var
 
 This page lists all of the environment variables provided by iash. They cannot be removed. In any release of iash, they have the `iash_` prefix.
 
-# v0.2 "Firmament"
-## Valid environment variables
+_Version: v0.2 "Firmament"_
+
+# Valid environment variables
   * `IASH_APP_NAME` (string, defaults to `"iash"`): The name of the application.
   * `IASH_APP_NAME_IN_PROMPT` (boolean, defaults to `true`): Whether or not to display the application name in command prompts.
   * `IASH_SYNC_ENV` (boolean, defaults to `true`): This determines whether iash will sync its internal variables with their corresponding environment variables.
@@ -16,7 +17,7 @@ This page lists all of the environment variables provided by iash. They cannot b
       * Windows Vista+: `%LOCALAPPDATA%\$IASH_APP_NAME`
       * Windows 2000/XP: `%APPDATA%\$IASH_APP_NAME`
 
-## Phasing out
+# Phasing out
 This lists all of the environment variables that were phased out by this release (but not yet removed). All environment variables that were phased out before and have not been removed are still being phased out.
 
   * `IASH_SYNC_ENV`: Its original intention, to change the prompt when the debugger is running, has been replaced by `$IASH_DEBUG_ACTIVE`.
