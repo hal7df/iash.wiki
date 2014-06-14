@@ -2,7 +2,7 @@ _For environment variables from previous versions, see [Standard Environment Var
 
 This page lists all of the environment variables provided by iash. They cannot be removed. In any release of iash, they have the `iash_` prefix.
 
-# v0.2 "Firmament" (upcoming)
+# v0.2 "Firmament"
 ## Valid environment variables
   * `IASH_APP_NAME` (string, defaults to `"iash"`): The name of the application.
   * `IASH_APP_NAME_IN_PROMPT` (boolean, defaults to `true`): Whether or not to display the application name in command prompts.
