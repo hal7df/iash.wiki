@@ -77,7 +77,7 @@ A vector of strings that contains the command line. This includes:
   * All arguments to the command
   * All options to the command
 
-If this function returns a vector whose first element is `"iash"`, ignore it (i.e. do not call [`cmdnotfound`](iash-class#cmdNotFound()). This command is used to invoke the shell debugger.
+If this function returns a vector whose first element is `"iash"`, ignore it (i.e. do not call [`cmdNotFound()`](iash-class#cmdnotfound). This command is used to invoke the shell debugger.
 
 ### `getLast()`
 
@@ -117,7 +117,7 @@ _Introduced in v0.1 "Dawn"_
 void clear ()
 ```
 
-Clears the command buffer. The [`getlast`](iash-class#getLast()) function will not work after calling this function (until a new command line has been prompted and processed).
+Clears the command buffer. The [`getLast`](iash-class#getlast) and [`cmdNotFound()`](iash-class#cmdnotfound) functions will not work after calling this function (until a new command line has been prompted and processed).
 
 ## Environment system
 
