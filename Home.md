@@ -28,5 +28,5 @@ If you are going to post an issue, please read the [issue rules](Issue-Tracker) 
 
 #### Older versions
 
-  * [Standard Environment Variables](Standard-Environment-Variables-(old-verisons)) -- A list of all of the environment variables provided by iash
+  * [Standard Environment Variables](Standard-Environment-Variables-(old-versions)) -- A list of all of the environment variables provided by iash
   * [Debug Console Commands](Debug-Console-Commands-(old-versions)) -- A list of all of the commands recognized by the iash debug console
