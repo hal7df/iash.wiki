@@ -89,7 +89,7 @@ std::vector<std::string> getLast ()
 
 Returns the command line from the last command prompt. This does not prompt a new line.
 
-#### Return value
+#### Return Value
 
 The vector from the last command prompt.
 
@@ -105,7 +105,7 @@ Returns a vector containing all of the options passed at the last command prompt
 
 Single-letter options are denoted by a single `-`, option strings are denoted by `--`.
 
-#### Return value
+#### Return Value
 
 A vector containing all of the options passed at the last prompt, without the minus characters (for example, `-a` would appear as `a`). Long single-letter option sequences (such as `-abcdef`) are split into individual options (`a`, `b`, `c`, `d`, `e`, `f`).
 
@@ -140,7 +140,7 @@ Gets an iash environment variable in various forms. The return type is indicated
 
   * `name`: The name of the variable.
 
-#### Return value
+#### Return Value
 
 The environment variable, if it exists. Note that the functions that return types other than `std::string` may not function properly if the variable cannot be translated into that type. The bool function will return false if the variable is something other than "true" is contained in the variable.
 
@@ -213,7 +213,7 @@ Loads the environment from file. If no file is specified, the file is `$IASH_CON
 
   * `filepath`: The file to load from.
 
-#### Return value
+#### Return Value
 
 True if successful, false if not.
 
