@@ -117,7 +117,7 @@ _Introduced in v0.1 "Dawn"_
 void clear()
 ```
 
-Clears the command buffer. The [`getLast()`](iash-class#getLast()) function will not work after calling this function (until a new command line has been prompted and processed).
+Clears the command buffer. The [`getLast`](iash-class#getLast()) function will not work after calling this function (until a new command line has been prompted and processed).
 
 ## Environment system
 
