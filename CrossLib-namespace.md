@@ -6,7 +6,7 @@ Since version 0.2 "Firmament", iash provides a small library that covers a few p
 
 Currently, CrossLib supports Unix-based systems (e.g. Linux, OSX) and Windows. If you want to add a system, make a pull request.
 
-If you are compiling on Unix-based systems, you need to link the `tinfo` library. This might change between systems (it could be `terminfo`, `curses`, or `ncurses`).
+If you are compiling on Unix-based systems, you need to link the `tinfo` library. This might change between systems (it could be `terminfo`, `curses`, or `ncurses`). If you use CMake, then this is already done for you.
 
 _Version: v0.2 "Firmament"_
 
