@@ -1,6 +1,6 @@
 # iash
 
-__Document has been moved to a [Doxygen-generated site on GitHub pages](https://hal7df.github.io/iash/docs/html/index.html). Please refer to that instead of this for documentation, as this is no longer maintained.__
+__NOTICE:__ Documentation has been moved to a [Doxygen-generated site on GitHub pages](https://hal7df.github.io/iash/docs/html/index.html). Please refer to that instead of this for documentation, as this is no longer maintained.
 
 Welcome to the iash wiki!
 
